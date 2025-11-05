@@ -1,0 +1,10 @@
+H:\C# Task\Calculator\bin\Debug\Calculator.exe.config
+H:\C# Task\Calculator\bin\Debug\Calculator.exe
+H:\C# Task\Calculator\bin\Debug\Calculator.pdb
+H:\C# Task\Calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+H:\C# Task\Calculator\obj\Debug\Calculator.Calculator.resources
+H:\C# Task\Calculator\obj\Debug\Calculator.Properties.Resources.resources
+H:\C# Task\Calculator\obj\Debug\Calculator.csproj.GenerateResource.cache
+H:\C# Task\Calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+H:\C# Task\Calculator\obj\Debug\Calculator.exe
+H:\C# Task\Calculator\obj\Debug\Calculator.pdb
